@@ -1,0 +1,6 @@
+# Configurações locais do IntelliJ IDEA
+.idea/
+
+# Arquivos compilados
+out/
+*.class
